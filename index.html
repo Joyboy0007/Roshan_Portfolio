@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roshan Vipinchandran — Precision Mechanical & Optomechanical Engineering</title>
+
+  <!-- Typography: Inter + Space Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Three.js CDN Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+</head>
+<body class="tech-dark">
+
+  <!-- Technical Canvas Grid Background -->
+  <div class="eng-grid-overlay" aria-hidden="true"></div>
+
+  <!-- FIXED NAVIGATION -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-monogram">RV</span>
+        <span class="brand-sub">// PRECISION OPTOMECHANICS</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#work" class="nav-item"><span class="num">01</span> WORK</a>
+        <a href="#experience" class="nav-item"><span class="num">02</span> EXPERIENCE</a>
+        <a href="#skills" class="nav-item"><span class="num">03</span> SKILLS</a>
+        <a href="#about" class="nav-item"><span class="num">04</span> ABOUT</a>
+        <a href="#contact" class="nav-item"><span class="num">05</span> CONTACT</a>
+      </nav>
+
+      <div class="nav-status-pill">
+        <span class="pulse-indicator"></span>
+        <span class="status-msg">SYSTEM: READY</span>
+      </div>
+
+      <button class="menu-btn" id="mobileMenuBtn" aria-label="Toggle Navigation">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+      <div class="drawer-links">
+        <a href="#work" class="drawer-item"><span class="num">01</span> WORK</a>
+        <a href="#experience" class="drawer-item"><span class="num">02</span> EXPERIENCE</a>
+        <a href="#skills" class="drawer-item"><span class="num">03</span> SKILLS</a>
+        <a href="#about" class="drawer-item"><span class="num">04</span> ABOUT</a>
+        <a href="#contact" class="drawer-item"><span class="num">05</span> CONTACT</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-layout">
+        
+        <div class="hero-text-block">
+          <div class="terminal-tag">
+            <span class="term-prefix">&gt;</span> ROSHAN VIPINCHANDRAN // PORTFOLIO_V2.6
+          </div>
+          <p class="role-descriptor">Mechanical Design · Optomechanics · Prototyping</p>
+          
+          <h1 class="hero-headline">
+            Designing<br />
+            <span class="glow-accent">Precision</span><br />
+            Hardware.
+          </h1>
+
+          <p class="hero-pitch">
+            Mechanical and optomechanical designer focused on sub-micron positioning platforms, quantum communication hardware, nano-scale microfluidics, and physical prototype manufacturing.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#work" class="btn btn-solid">EXPLORE HARDWARE</a>
+            <a href="#contact" class="btn btn-ghost">GET IN TOUCH</a>
+          </div>
+
+          <div class="hero-specs-banner">
+            <div class="spec-node">
+              <span class="node-title">CAD SPECIALTY</span>
+              <span class="node-data">Kinematics & Multi-Axis Stages</span>
+            </div>
+            <div class="spec-node">
+              <span class="node-title">CORE CAD</span>
+              <span class="node-data">SolidWorks / DFM / GD&T</span>
+            </div>
+            <div class="spec-node">
+              <span class="node-title">PROTOTYPING</span>
+              <span class="node-data">3D Print / Nano-AM / CNC</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dynamic Optomechanical Crosshair HUD -->
+        <div class="hero-graphic-block" aria-hidden="true">
+          <div class="alignment-rig">
+            <div class="ring outer-ring"></div>
+            <div class="ring middle-ring"></div>
+            <div class="ring inner-ring"></div>
+            <div class="crosshair-h"></div>
+            <div class="crosshair-v"></div>
+            <div class="quadrant-label q1">X: +0.000 µm</div>
+            <div class="quadrant-label q2">Y: +0.000 µm</div>
+            <div class="quadrant-label q3">Z: +0.000 µm</div>
+            <div class="quadrant-label q4">θ: 000.00°</div>
+            <div class="focal-point"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- WORK / CAD BENCH SECTION -->
+    <section id="work" class="work-section">
+      <div class="container">
+        
+        <div class="section-heading-bar">
+          <div>
+            <span class="section-index">[ SECTION // 01 ]</span>
+            <h2 class="section-title">SELECTED WORK</h2>
+          </div>
+          <p class="section-lead">Interactive 3D GLTF CAD models, optical fixtures, and production assemblies.</p>
+        </div>
+
+        <div class="projects-stack">
+
+          <!-- PROJECT 01: PM FIBER SPLICER -->
+          <article class="workstation-card" data-project-id="pm-fiber-splicer">
+            
+            <div class="workstation-top">
+              <div class="workstation-meta">
+                <span class="proj-id">PROJECT_01</span>
+                <span class="proj-cat">Mechanical Design / Optomechanics</span>
+                <h3 class="proj-title">PM Fiber Splicer</h3>
+              </div>
+              <div class="workstation-actions">
+                <button class="btn-action open-case-study-btn" data-target="pm-fiber-splicer">VIEW CASE STUDY ↗</button>
+              </div>
+            </div>
+
+            <p class="proj-desc">
+              Mechanical platform engineered for sub-micron translation and rotational alignment of polarization-maintaining optical fibers with magnetic kinematic clamping.
+            </p>
+
+            <!-- 3D WORKBENCH -->
+            <div class="cad-workstation" 
+                 data-model-src="assets/models/pm-fiber-splicer.gltf" 
+                 data-fallback-img="assets/images/pm-fiber-splicer.jpg" 
+                 data-model-name="PM Fiber Splicer">
+              
+              <!-- Three.js Canvas Container -->
+              <div class="cad-canvas-viewport"></div>
+
+              <!-- HUD Overlay -->
+              <div class="cad-hud-top">
+                <div class="hud-file-info">
+                  <span class="hud-badge">LIVE_CAD_RENDER</span>
+                  <span class="hud-filename">pm-fiber-splicer.gltf</span>
+                </div>
+                <div class="hud-controls-group">
+                  <button class="hud-btn toggle-wire-btn" title="Toggle Wireframe">WIREFRAME</button>
+                  <button class="hud-btn toggle-rot-btn active" title="Toggle Rotation">AUTO-SPIN</button>
+                  <button class="hud-btn reset-cam-btn" title="Reset Camera View">RESET VIEW</button>
+                  <button class="hud-btn fs-btn" title="Fullscreen">EXPAND</button>
+                </div>
+              </div>
+
+              <div class="cad-hud-bottom">
+                <span class="hud-instructions">CLICK & DRAG: ROTATE · SCROLL: ZOOM · RIGHT-CLICK: PAN</span>
+                <span class="hud-coords" data-coords>X: 0.00 | Y: 0.00 | Z: 0.00</span>
+              </div>
+
+              <!-- Fallback / Loader Screen -->
+              <div class="cad-loader-screen">
+                <div class="tech-spinner"></div>
+                <span class="loader-status">INITIALIZING GLTF DATA STREAM...</span>
+              </div>
+            </div>
+
+            <!-- Parameters Banner -->
+            <div class="tech-spec-strip">
+              <div class="spec-cell">
+                <span class="cell-label">KINEMATIC AXES</span>
+                <span class="cell-data">X, Y, Z + Continuous θ-Rotation</span>
+              </div>
+              <div class="spec-cell">
+                <span class="cell-label">ALIGNMENT FIXTURE</span>
+                <span class="cell-data">Ceramic V-Groove & Magnetic Clamp</span>
+              </div>
+              <div class="spec-cell">
+                <span class="cell-label">LOSS TARGET</span>
+                <span class="cell-data">&lt; 0.05 dB Splice Insertion Loss</span>
+              </div>
+              <div class="spec-cell">
+                <span class="cell-label">POLARIZATION EXTINCTION</span>
+                <span class="cell-data">&gt; 30 dB PER Preservation Target</span>
+              </div>
+            </div>
+
+            <div class="chip-row">
+              <span class="chip">SolidWorks</span>
+              <span class="chip">Kinematics</span>
+              <span class="chip">Sub-Micron Adjustment</span>
+              <span class="chip">Optomechanical Alignment</span>
+              <span class="chip">DFM</span>
+            </div>
+
+          </article>
+
+
+          <!-- PROJECT 02: QuILA DEPLOYMENT -->
+          <article class="workstation-card" data-project-id="quila-deployment">
+            
+            <div class="workstation-top">
+              <div class="workstation-meta">
+                <span class="proj-id">PROJECT_02</span>
+                <span class="proj-cat">Hardware Integration / Mechanical Installation</span>
+                <h3 class="proj-title">QuILA Deployment</h3>
+              </div>
+              <div class="workstation-actions">
+                <button class="btn-action open-case-study-btn" data-target="quila-deployment">VIEW CASE STUDY ↗</button>
+              </div>
+            </div>
+
+            <p class="proj-desc">
+              Mechanical infrastructure design and physical rack deployment of quantum communication transmitter/receiver chassis, including thermal and vibration mitigation.
+            </p>
+
+            <!-- 3D WORKBENCH -->
+            <div class="cad-workstation" 
+                 data-model-src="assets/models/alice-chassis.gltf" 
+                 data-fallback-img="assets/images/quila.jpg" 
+                 data-model-name="Quantum Optical Chassis">
+              
+              <div class="cad-canvas-viewport"></div>
+
+              <div class="cad-hud-top">
+                <div class="hud-file-info">
+                  <span class="hud-badge">LIVE_CAD_RENDER</span>
+                  <span class="hud-filename">alice-chassis.gltf</span>
+                </div>
+                <div class="hud-controls-group">
+                  <button class="hud-btn toggle-wire-btn" title="Toggle Wireframe">WIREFRAME</button>
+                  <button class="hud-btn toggle-rot-btn active" title="Toggle Rotation">AUTO-SPIN</button>
+                  <button class="hud-btn reset-cam-btn" title="Reset Camera View">RESET VIEW</button>
+                  <button class="hud-btn fs-btn" title="Fullscreen">EXPAND</button>
+                </div>
+              </div>
+
+              <div class="cad-hud-bottom">
+                <span class="hud-instructions">CLICK & DRAG: ROTATE · SCROLL: ZOOM · RIGHT-CLICK: PAN</span>
+                <span class="hud-coords" data-coords>X: 0.00 | Y: 0.00 | Z: 0.00</span>
+              </div>
+
+              <div class="cad-loader-screen">
+                <div class="tech-spinner"></div>
+                <span class="loader-status">INITIALIZING GLTF DATA STREAM...</span>
+              </div>
+            </div>
+
+            <!-- Parameters Banner -->
+            <div class="tech-spec-strip">
+              <div class="spec-cell">
+                <span class="cell-label">FORM FACTOR</span>
+                <span class="cell-data">19-Inch 4U Sub-Rack Chassis</span>
+              </div>
+              <div class="spec-cell">
+                <span class="cell-label">VIBRATION ISOLATION</span>
+                <span class="cell-data">Elastomeric Damping Sub-Assembly</span>
+              </div>
+              <div class="spec-cell">
+                <span class="cell-label">RACK COMPLIANCE</span>
+                <span class="cell-data">EIA-310-D Standard Fit</span>
+              </div>
+              <div class="spec-cell">
+                <span class="cell-label">THERMAL TARGET</span>
+                <span class="cell-data">&lt; 2.0°C Gradient Across Board</span>
+              </div>
+            </div>
+
+            <div class="chip-row">
+              <span class="chip">Chassis Design</span>
+              <span class="chip">Rack Integration</span>
+              <span class="chip">Quantum Comm Hardware</span>
+              <span class="chip">Thermal Isolation</span>
+              <span class="chip">Field Installation</span>
+            </div>
+
+          </article>
+
+
+          <!-- PROJECT 03: OPTOFLUIDIC DEVICE -->
+          <article class="workstation-card" data-project-id="optofluidic-device">
+            
+            <div class="workstation-top">
+              <div class="workstation-meta">
+                <span class="proj-id">PROJECT_03</span>
+                <span class="proj-cat">Micro-scale Design / Nano 3D Printing</span>
+                <h3 class="proj-title">Optofluidic Device</h3>
+              </div>
+              <div class="workstation-actions">
+                <button class="btn-action open-case-study-btn" data-target="optofluidic-device">VIEW CASE STUDY ↗</button>
+              </div>
+            </div>
+
+            <p class="proj-desc">
+              Design and micro-fabrication of a monolithic optofluidic analysis chip manufactured via Two-Photon Polymerization (2PP) for real-time laser interrogation of particles.
+            </p>
+
+            <!-- 3D WORKBENCH -->
+            <div class="cad-workstation" 
+                 data-model-src="assets/Optofluidic Device.glb" 
+                 data-fallback-img="assets/images/optofluidic.jpg" 
+                 data-model-name="Optofluidic Micro-Device">
+              
+              <div class="cad-canvas-viewport"></div>
+
+              <div class="cad-hud-top">
+                <div class="hud-file-info">
+                  <span class="hud-badge">LIVE_CAD_RENDER</span>
+                  <span class="hud-filename">optofluidic.gltf</span>
+                </div>
+                <div class="hud-controls-group">
+                  <button class="hud-btn toggle-wire-btn" title="Toggle Wireframe">WIREFRAME</button>
+                  <button class="hud-btn toggle-rot-btn active" title="Toggle Rotation">AUTO-SPIN</button>
+                  <button class="hud-btn reset-cam-btn" title="Reset Camera View">RESET VIEW</button>
+                  <button class="hud-btn fs-btn" title="Fullscreen">EXPAND</button>
+                </div>
+              </div>
+
+              <div class="cad-hud-bottom">
+                <span class="hud-instructions">CLICK & DRAG: ROTATE · SCROLL: ZOOM · RIGHT-CLICK: PAN</span>
+                <span class="hud-coords" data-coords>X: 0.00 | Y: 0.00 | Z: 0.00</span>
+              </div>
+
+              <div class="cad-loader-screen">
+                <div class="tech-spinner"></div>
+                <span class="loader-status">INITIALIZING GLTF DATA STREAM...</span>
+              </div>
+            </div>
+
+            <!-- Parameters Banner -->
+            <div class="tech-spec-strip">
+              <div class="spec-cell">
+                <span class="cell-label">FABRICATION TECH</span>
+                <span class="cell-data">UpNano 2-Photon Nano-Printing</span>
+              </div>
+              <div class="spec-cell">
+                <span class="cell-label">FEATURE RESOLUTION</span>
+                <span class="cell-data">Sub-Micron (±200 nm Target)</span>
+              </div>
+              <div class="spec-cell">
+                <span class="cell-label">FLUID INTERFACE</span>
+                <span class="cell-data">Zero-Dead-Volume Micro-Ports</span>
+              </div>
+              <div class="spec-cell">
+                <span class="cell-label">OPTICAL WINDOW</span>
+                <span class="cell-data">Optical Surface Finish (Ra &lt; 15 nm)</span>
+              </div>
+            </div>
+
+            <div class="chip-row">
+              <span class="chip">Nano 3D Printing</span>
+              <span class="chip">UpNano</span>
+              <span class="chip">Microfluidics</span>
+              <span class="chip">Micro-CAD</span>
+              <span class="chip">Optical Interrogation</span>
+            </div>
+
+          </article>
+
+
+          <!-- PROJECT 04: MECHANICAL SYSTEMS -->
+          <article class="workstation-card" data-project-id="mechanical-systems">
+            
+            <div class="workstation-top">
+              <div class="workstation-meta">
+                <span class="proj-id">PROJECT_04</span>
+                <span class="proj-cat">CAD / Product Development</span>
+                <h3 class="proj-title">Mechanical Systems & Hardware</h3>
+              </div>
+              <div class="workstation-actions">
+                <button class="btn-action open-case-study-btn" data-target="mechanical-systems">VIEW CASE STUDY ↗</button>
+              </div>
+            </div>
+
+            <p class="proj-desc">
+              Parametric enclosure design, kinematic mounting systems, and light-tight modular fixtures for lab-scale R&D testing.
+            </p>
+
+            <div class="cad-workstation static-render-mode" data-fallback-img="assets/images/chassis.jpg">
+              <img src="assets/images/chassis.jpg" alt="Mechanical Systems Enclosure Design" class="static-cad-img lightbox-trigger" />
+              <div class="cad-hud-top">
+                <div class="hud-file-info">
+                  <span class="hud-badge">STATIC_ENGINEERING_DRAWING</span>
+                  <span class="hud-filename">chassis-assembly-drawing.jpg</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="tech-spec-strip">
+              <div class="spec-cell">
+                <span class="cell-label">MANUFACTURING</span>
+                <span class="cell-data">3-Axis CNC Milling & Sheet Bending</span>
+              </div>
+              <div class="spec-cell">
+                <span class="cell-label">DRAFTING STANDARD</span>
+                <span class="cell-data">GD&T (ASME Y14.5)</span>
+              </div>
+              <div class="spec-cell">
+                <span class="cell-label">SEALING</span>
+                <span class="cell-data">Interlocking Labyrinth Light Seal</span>
+              </div>
+              <div class="spec-cell">
+                <span class="cell-label">MATERIAL SELECTION</span>
+                <span class="cell-data">6061-T6 Aluminum / Black Anodized</span>
+              </div>
+            </div>
+
+            <div class="chip-row">
+              <span class="chip">SolidWorks</span>
+              <span class="chip">AutoCAD</span>
+              <span class="chip">DFM / DFA</span>
+              <span class="chip">Rapid Prototyping</span>
+              <span class="chip">GD&T</span>
+            </div>
+
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience" class="exp-section">
+      <div class="container">
+        
+        <div class="section-heading-bar">
+          <div>
+            <span class="section-index">[ SECTION // 02 ]</span>
+            <h2 class="section-title">EXPERIENCE</h2>
+          </div>
+          <p class="section-lead">Applied mechanical engineering and precision development timeline.</p>
+        </div>
+
+        <div class="timeline-tree">
+          <div class="timeline-row">
+            <div class="timeline-axis">
+              <div class="axis-node"></div>
+            </div>
+            <div class="timeline-body">
+              <div class="timeline-header-meta">
+                <span class="company-badge">Samgnya Technologies Foundation</span>
+                <span class="date-badge">R&D AND HARDWARE DEPLOYMENT</span>
+              </div>
+              <h3 class="role-title">Mechanical / Project Development Engineer</h3>
+              <p class="role-summary">
+                Leading mechanical design and hardware execution for advanced optoelectronic and quantum communication projects.
+              </p>
+              <ul class="role-bullets">
+                <li>Designed multi-axis optomechanical alignment fixtures and fiber splicing sub-assemblies in SolidWorks.</li>
+                <li>Managed the mechanical integration, chassis mounting, and physical validation for the QuILA deployment program.</li>
+                <li>Created complete GD&T manufacturing drawings, tolerance stack-up analyses, and DFM documentation for external CNC fabricators.</li>
+                <li>Fabricated high-iteration test jigs and functional enclosures using industrial 3D printing and precision hand assembly.</li>
+              </ul>
+              <div class="chip-row">
+                <span class="chip">Mechanical Design</span>
+                <span class="chip">Optomechanics</span>
+                <span class="chip">QuILA Hardware</span>
+                <span class="chip">SolidWorks</span>
+                <span class="chip">3D Prototyping</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SKILLS MATRIX -->
+    <section id="skills" class="skills-section">
+      <div class="container">
+        
+        <div class="section-heading-bar">
+          <div>
+            <span class="section-index">[ SECTION // 03 ]</span>
+            <h2 class="section-title">TECHNICAL MATRIX</h2>
+          </div>
+          <p class="section-lead">Specialized tooling, engineering methodologies, and hardware domains.</p>
+        </div>
+
+        <div class="matrix-grid">
+          
+          <div class="matrix-cell">
+            <div class="matrix-cell-head">
+              <span class="cell-num">01/</span>
+              <h3 class="cell-title">CAD & DRAFTING</h3>
+            </div>
+            <ul class="matrix-list">
+              <li><span>▪</span> SolidWorks (Advanced Parts, Assemblies & Surfacing)</li>
+              <li><span>▪</span> AutoCAD (2D Mechanical Drawings)</li>
+              <li><span>▪</span> Autodesk Fusion 360</li>
+              <li><span>▪</span> GD&T (ASME Y14.5 Standards)</li>
+              <li><span>▪</span> Tolerance Stack-Up Calculation</li>
+            </ul>
+          </div>
+
+          <div class="matrix-cell">
+            <div class="matrix-cell-head">
+              <span class="cell-num">02/</span>
+              <h3 class="cell-title">OPTOMECHANICS</h3>
+            </div>
+            <ul class="matrix-list">
+              <li><span>▪</span> Kinematic Mounts & Flexure Design</li>
+              <li><span>▪</span> Sub-Micron Alignment Systems</li>
+              <li><span>▪</span> Thermal Drift Compensation</li>
+              <li><span>▪</span> Optical Breadboard & Rack Integration</li>
+              <li><span>▪</span> Light-Tight Chassis Architecture</li>
+            </ul>
+          </div>
+
+          <div class="matrix-cell">
+            <div class="matrix-cell-head">
+              <span class="cell-num">03/</span>
+              <h3 class="cell-title">PROTOTYPING & MFG</h3>
+            </div>
+            <ul class="matrix-list">
+              <li><span>▪</span> 3D Printing (FDM / SLA / Resin)</li>
+              <li><span>▪</span> Nano 3D Printing (UpNano 2PP)</li>
+              <li><span>▪</span> CNC Machining Workflow Planning</li>
+              <li><span>▪</span> Sheet Metal Enclosure DFM</li>
+              <li><span>▪</span> Bench Assembly & Verification</li>
+            </ul>
+          </div>
+
+          <div class="matrix-cell">
+            <div class="matrix-cell-head">
+              <span class="cell-num">04/</span>
+              <h3 class="cell-title">COMPUTATION</h3>
+            </div>
+            <ul class="matrix-list">
+              <li><span>▪</span> Python (Automation / Data Analysis)</li>
+              <li><span>▪</span> C / C++</li>
+              <li><span>▪</span> SQL Database Basics</li>
+              <li><span>▪</span> Mechanical Automation Scripting</li>
+              <li><span>▪</span> FEA Simulation & Structural Checking</li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about-section">
+      <div class="container about-flex">
+        
+        <div class="about-prose">
+          <span class="section-index">[ SECTION // 04 ]</span>
+          <h2 class="section-title">ABOUT ROSHAN</h2>
+          
+          <p class="about-lead">
+            I build mechanical systems where physical tolerances directly govern optical, quantum, and fluidic performance.
+          </p>
+
+          <p class="about-body">
+            My background centers on precision engineering, bridging the gap between digital CAD geometry and physical hardware. Whether developing sub-micron fiber positioning rigs, integrating quantum communications equipment into standard server racks, or fabricating micro-scale 3D-printed channels, my workflow emphasizes kinematic clarity, clean DFM practices, and rapid physical iteration.
+          </p>
+
+          <div class="quote-card">
+            "Good hardware design doesn't fight manufacturing constraints; it integrates them directly into the kinematics."
+          </div>
+        </div>
+
+        <div class="about-spec-box">
+          <div class="spec-box-top">
+            <span>ENGINEER_SPEC.SYS</span>
+            <span class="box-indicator"></span>
+          </div>
+          <div class="spec-box-content">
+            <div class="spec-kv">
+              <span class="k">NAME:</span>
+              <span class="v">Roshan Vipinchandran</span>
+            </div>
+            <div class="spec-kv">
+              <span class="k">FIELD:</span>
+              <span class="v">Mechanical & Optomechanical Design</span>
+            </div>
+            <div class="spec-kv">
+              <span class="k">PRIMARY TOOL:</span>
+              <span class="v">Dassault Systèmes SolidWorks</span>
+            </div>
+            <div class="spec-kv">
+              <span class="k">SPECIALIZATION:</span>
+              <span class="v">Multi-Axis Stages, Optomechanics, DFM</span>
+            </div>
+            <div class="spec-kv">
+              <span class="k">HARDWARE PHILOSOPHY:</span>
+              <span class="v">Kinematic constraint, zero backlash, rigorous GD&T</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        
+        <div class="contact-terminal">
+          <div class="terminal-head">
+            <span class="section-index">[ SECTION // 05 ]</span>
+            <span class="term-status">CONNECTION_OPEN</span>
+          </div>
+
+          <h2 class="contact-title">
+            LET’S BUILD<br />
+            <span class="glow-accent">SOMETHING PRECISE.</span>
+          </h2>
+          
+          <p class="contact-desc">
+            Open for mechanical design engineering positions, optomechanical consulting, precision prototyping, and quantum hardware development.
+          </p>
+
+          <div class="contact-grid">
+            
+            <a href="mailto:your.email@example.com" class="contact-tile">
+              <div class="tile-top">
+                <span class="tile-type">EMAIL</span>
+                <span class="tile-icon">↗</span>
+              </div>
+              <span class="tile-data">your.email@example.com</span>
+            </a>
+
+            <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" class="contact-tile">
+              <div class="tile-top">
+                <span class="tile-type">LINKEDIN</span>
+                <span class="tile-icon">↗</span>
+              </div>
+              <span class="tile-data">linkedin.com/in/roshan</span>
+            </a>
+
+            <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="contact-tile">
+              <div class="tile-top">
+                <span class="tile-type">GITHUB</span>
+                <span class="tile-icon">↗</span>
+              </div>
+              <span class="tile-data">github.com/roshan</span>
+            </a>
+
+            <a href="assets/Roshan_Resume.pdf" target="_blank" class="contact-tile resume-tile">
+             <div class="tile-top">
+             <span class="tile-type">CURRICULUM VITAE</span>
+             <span class="tile-icon">↓</span>
+             </div>
+             <span class="tile-data">Download Roshan_Resume.pdf</span>
+            </a>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <strong>ROSHAN VIPINCHANDRAN</strong>
+        <span class="footer-divider">/</span>
+        <span>Mechanical · Optomechanical · Prototyping</span>
+      </div>
+      <div class="footer-right">
+        <span>© 2026 Roshan Vipinchandran</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TECHNICAL CASE STUDY DRAWER MODAL -->
+  <div class="cs-modal-overlay" id="csModal" aria-hidden="true">
+    <div class="cs-modal-panel">
+      <button class="cs-close-btn" id="csCloseBtn">&times; CLOSE [ESC]</button>
+      <div class="cs-modal-scroll" id="csModalBody">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="lightbox" id="lightboxModal" aria-hidden="true">
+    <button class="lightbox-close-btn" id="lightboxClose">&times;</button>
+    <img src="" alt="Enlarged CAD view" id="lightboxImg" />
+    <div class="lightbox-label" id="lightboxLabel"></div>
+  </div>
+
+  <!-- Core Script -->
+  <script src="script.js"></script>
+</body>
+</html>
